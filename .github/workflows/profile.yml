@@ -19,8 +19,8 @@ jobs:
       # Lifetime commits, languages, monthly commit history
       - run: python scripts/profile_cards.py ${{ github.repository_owner }} dist
         env:
-          # Add a METRICS_TOKEN secret (classic PAT, `repo` + `read:user`) to include private repos
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          # GHPAT: classic PAT (`repo` + `read:user`) so private repos are counted; falls back to the default token
+          GITHUB_TOKEN: ${{ secrets.GHPAT || secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - uses: Platane/snk@v3
         with:
@@ -35,4 +35,4 @@ jobs:
           target_branch: output
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GHPAT || secrets.GITHUB_TOKEN }}
