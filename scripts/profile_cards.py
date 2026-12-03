@@ -103,12 +103,12 @@ def stats_card(d, t, title):
     rows = [("Lifetime commits", d["commits"]), ("Pull requests", d["prs"]), ("Issues", d["issues"]),
             ("Contributed to", d["contributed"]), ("Stars earned", d["stars"])]
     body = "".join(
-        f'<text x="20" y="{64 + i * 24}" class="l">{label}</text>'
-        f'<text x="330" y="{64 + i * 24}" class="n" text-anchor="end">{value:,}</text>'
+        f'<text x="20" y="{62 + i * 22}" class="l">{label}</text>'
+        f'<text x="475" y="{62 + i * 22}" class="n" text-anchor="end">{value:,}</text>'
         for i, (label, value) in enumerate(rows))
-    body += f'<text x="20" y="{64 + len(rows) * 24}" class="m">since {d["since"]} · ' + \
+    body += f'<text x="20" y="{62 + len(rows) * 22}" class="m">since {d["since"]} · ' + \
             " · ".join(f"'{str(y)[2:]} {c:,}" for y, c in d["commits_by_year"].items() if c) + "</text>"
-    return frame(t, 350, 200, title, body)
+    return frame(t, 495, 195, title, body)
 
 
 def langs_card(d, t, title, colors):
@@ -116,15 +116,15 @@ def langs_card(d, t, title, colors):
     total = sum(s for _, s in top) or 1
     x, bar = 20.0, ""
     for i, (_, size) in enumerate(top):
-        wpx = 310 * size / total
+        wpx = 455 * size / total
         bar += f'<rect x="{x:.1f}" y="50" width="{wpx:.1f}" height="8" fill="{colors[i % len(colors)]}"/>'
         x += wpx
-    body = f'<clipPath id="r"><rect x="20" y="50" width="310" height="8" rx="4"/></clipPath><g clip-path="url(#r)">{bar}</g>'
+    body = f'<clipPath id="r"><rect x="20" y="50" width="455" height="8" rx="4"/></clipPath><g clip-path="url(#r)">{bar}</g>'
     for i, (name, size) in enumerate(top):
-        cx, cy = 20 + (i % 2) * 160, 82 + (i // 2) * 24
+        cx, cy = 20 + (i % 3) * 155, 84 + (i // 3) * 26
         body += (f'<circle cx="{cx + 5}" cy="{cy - 4}" r="5" fill="{colors[i % len(colors)]}"/>'
                  f'<text x="{cx + 16}" y="{cy}" class="l">{escape(name)} <tspan class="m">{100 * size / total:.1f}%</tspan></text>')
-    return frame(t, 350, 200, title, body)
+    return frame(t, 495, 195, title, body)
 
 
 def history_card(d, t, title):
@@ -155,9 +155,9 @@ def main():
         "langs-pink.svg": langs_card(d, THEMES["pink"], "♡ Languages ♡", LANG_COLORS_PINK),
         "history-dark.svg": history_card(d, THEMES["dark"], "Battle History"),
         "history-pink.svg": history_card(d, THEMES["pink"], "♬ Commit History ♬"),
-        "stats-blue.svg": stats_card(d, THEMES["blue"], "✦ Lifetime Stats ✦"),
-        "langs-blue.svg": langs_card(d, THEMES["blue"], "✦ Languages ✦", LANG_COLORS_BLUE),
-        "history-blue.svg": history_card(d, THEMES["blue"], "✦ Commit History ✦"),
+        "stats-blue.svg": stats_card(d, THEMES["blue"], "Lifetime Stats"),
+        "langs-blue.svg": langs_card(d, THEMES["blue"], "Languages", LANG_COLORS_BLUE),
+        "history-blue.svg": history_card(d, THEMES["blue"], "Commit History"),
     }
     for name, svg in cards.items():
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:

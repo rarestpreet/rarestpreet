@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,ui-monospace,monospace} .h{fill:#4361ee;font-size:16px;font-weight:700} .k{fill:#7083b5;font-size:13px} .v{fill:#33406b;font-size:14px}</style>
+<rect x="0.5" y="0.5" width="559" height="299" rx="8" fill="#f3f7ff" stroke="#d3e0ff"/>
+<rect x="0.5" y="0.5" width="559" height="44" rx="8" fill="#e1eaff"/>
+<rect x="0.5" y="30" width="559" height="15" fill="#e1eaff"/>
+<circle cx="24" cy="23" r="5" fill="#4361ee"/><circle cx="42" cy="23" r="5" fill="#8fb0ff"/><circle cx="60" cy="23" r="5" fill="#b8c8ff"/>
+<text x="536" y="28" class="h" text-anchor="end">rarestpreet@github</text>
+<text x="24" y="86" class="k">name</text><text x="150" y="86" class="v">Arpit Goswami (Preet)</text><text x="24" y="112" class="k">education</text><text x="150" y="112" class="v">B.Tech, Information Technology</text><text x="24" y="138" class="k">role</text><text x="150" y="138" class="v">Backend developer</text><text x="24" y="164" class="k">languages</text><text x="150" y="164" class="v">Java, Kotlin, JS/TS, Python</text><text x="24" y="190" class="k">stack</text><text x="150" y="190" class="v">Spring Boot, Redis, React, Docker</text><text x="24" y="216" class="k">focus</text><text x="150" y="216" class="v">Rate limiters, auth, microservices</text><text x="24" y="242" class="k">status</text><text x="150" y="242" class="v">Open to work (backend roles)</text><text x="24" y="268" class="k">interests</text><text x="150" y="268" class="v">Anime, games, live wallpapers</text>
+</svg>
