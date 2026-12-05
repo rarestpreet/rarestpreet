@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+<style>text{font-family:'Cutive Mono', ui-monospace, monospace;} .t{fill:#4361ee;font-size:16px;font-weight:700}
+.l{fill:#33406b;font-size:13px} .m{fill:#7083b5;font-size:11px} .n{fill:#4361ee;font-size:13px;font-weight:700}</style>
+<rect x="0.5" y="0.5" width="494" height="194" rx="6" fill="#f3f7ff" stroke="#d3e0ff"/>
+<text x="20" y="32" class="t">Lifetime Stats</text>
+<text x="20" y="62" class="l">Lifetime commits</text><text x="475" y="62" class="n" text-anchor="end">806</text><text x="20" y="84" class="l">Pull requests</text><text x="475" y="84" class="n" text-anchor="end">28</text><text x="20" y="106" class="l">Issues</text><text x="475" y="106" class="n" text-anchor="end">8</text><text x="20" y="128" class="l">Contributed to</text><text x="475" y="128" class="n" text-anchor="end">5</text><text x="20" y="150" class="l">Stars earned</text><text x="475" y="150" class="n" text-anchor="end">1</text><text x="20" y="172" class="m">since 2023 · '24 11 · '25 53 · '26 742</text>
+</svg>
